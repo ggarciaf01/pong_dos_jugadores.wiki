@@ -5,3 +5,7 @@
 **Fecha:** 21/02/2021
 
 # **CONTENIDO**
+
+[Manual de usuario.](https://github.com/ggarciaf01/pong_dos_jugadores/wiki/Manual-de-usuario)
+
+[Página web del autor.](https://github.com/ggarciaf01)
